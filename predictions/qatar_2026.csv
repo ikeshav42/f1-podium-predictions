@@ -1,0 +1,23 @@
+,driver,team_name,grid,podium_chance
+1,VER,Red Bull Racing,6,0.815
+2,ANT,Mercedes,2,0.645
+3,RUS,Mercedes,1,0.564
+4,NOR,McLaren,3,0.435
+5,PIA,McLaren,4,0.267
+6,HAD,Red Bull Racing,5,0.135
+7,LEC,Ferrari,7,0.103
+8,HAM,Ferrari,9,0.068
+9,LAW,Racing Bulls,10,0.012
+10,GAS,Alpine,12,0.009
+11,LIN,Racing Bulls,8,0.007
+12,BEA,Haas F1 Team,11,0.007
+13,BOR,Audi,13,0.007
+14,COL,Alpine,14,0.007
+15,CAM,Haas F1 Team,15,0.007
+16,HUL,Audi,16,0.007
+17,SAI,Williams,17,0.007
+18,ALB,Williams,18,0.007
+19,ALO,Aston Martin,19,0.007
+20,STR,Aston Martin,20,0.007
+21,BOT,Cadillac,21,0.007
+22,PER,Cadillac,22,0.007
