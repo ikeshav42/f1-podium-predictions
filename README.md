@@ -13,7 +13,7 @@ All notebooks are copies of `notebooks/Race_Template.ipynb`. For a new race, cop
 | Brazil (8 Nov), corrected version | Russell, Norris, Leclerc | Norris, Verstappen, Hadjar | 1 of 3 |
 | Las Vegas (22 Nov UTC) | Verstappen, Hadjar, Russell | Verstappen, Norris, Piastri | 1 of 3 |
 | Qatar (29 Nov UTC) | Verstappen, Antonelli, Russell | Antonelli, Russell, Piastri | 2 of 3 |
-| Abu Dhabi (6 Dec UTC) | Antonelli, Hadjar, Russell | to be added after the race | |
+| Abu Dhabi (6 Dec UTC) | Antonelli, Hadjar, Russell | Verstappen, Piastri, Antonelli | 1 of 3 |
 
 Notes on the table:
 
@@ -27,6 +27,7 @@ Notes on the table:
 - Qatar: made after qualifying and before the race. The grid matches the official one. Only Perez has a penalty (5 places) and it changes nothing because he qualified last. An impeding investigation on Camara was still open when I ran it. Verstappen starts 6th and is still the top pick because of his recent form, but the model is only slightly ahead of the top 3 on the grid rule (2.16 against 2.04 of 3 on the tested races).
 - Qatar result: Antonelli won, Russell 2nd, Piastri 3rd. Verstappen started 6th and finished 4th, about 1.2 seconds behind Piastri. Russell led early, then debris from a polystyrene block got stuck under his car after the lap 12 virtual safety car and he lost pace, so Antonelli passed him at the second stops. "Top 3 on the grid" (Russell, Antonelli, Norris) also got 2 of 3 here, so the model and the simple rule tied. Piastri was 27% in my model.
 - Abu Dhabi: made after qualifying and before the race. The grid is the qualifying order, no grid penalties were on record. Piastri's Q1 incident got no further action. Bearman's unsafe release in Q2 was still under investigation when I ran it, and he starts 14th so it does not change the picks. The best model on the tested races was a decision tree on grid and form (2.15 of 3 against 2.04 for the top 3 on the grid rule). It gave Russell and Verstappen the same chance (50%), so I took the one with the better grid slot, Russell.
+- Abu Dhabi result: Verstappen won from 4th, passing Piastri on lap 57 of 58. Antonelli was 3rd. Hadjar started on pole, lost the lead on the first lap, had aero damage and finished 8th. Russell was 5th. Norris (4th) was under investigation for leaving the track when I wrote this, which could move Russell to 4th but not onto the podium. "Top 3 on the grid" was the same three drivers as my picks, so it also got 1 of 3. Verstappen was the driver the model had tied with Russell, and I took Russell on the grid slot tie-break.
 - I will keep the misses in the table.
 
 ## How it works
